@@ -1,5 +1,9 @@
 # Orientation Registry Graph (ORG)
 
+```markdown
+[![ORCID](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0008-3968-2252)  
+[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.19926169.svg)](https://doi.org/10.5281/zenodo.19926169)
+```
 Orientation Registry Graph (ORG) is a novel digital framework introduced by Umair Abbas for modeling, managing, and verifying architectural spaces using a graph-based approach. Positioned at the intersection of Graph Theory, Spatial Computing, and Cryptography, ORG functions as a unified protocol, data structure, and verification layer.
 
 ORG represents buildings as directed, attributed graphs where nodes correspond to spatial entities such as rooms, doors, and corridors, and edges encode orientation-based relationships including adjacency, alignment, and accessibility. Each component is enriched with geometric data (coordinates and vectors), semantic roles (entry points or structural elements), and cryptographic hashes to ensure data integrity.
