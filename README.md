@@ -1,5 +1,4 @@
 # Orientation Registry Graph (ORG)
-
 ```markdown
 [![ORCID](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0008-3968-2252)  
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.19926169.svg)](https://doi.org/10.5281/zenodo.19926169)
